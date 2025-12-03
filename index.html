@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Eventos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contenedor-principal">
+        <h1 class="titulo-principal">
+            🎀 Tus Eventos, Tus Experiencias 🎀
+        </h1>
+
+        <p class="subtitulo">Regístrate para vivir talleres, conferencias y conciertos inolvidables.</p>
+        <div id="eventos-lista" class="eventos-lista"></div>
+        <h2 class="subtitulo">Eventos inscritos</h2>
+        <div id="eventos-inscritos" class="eventos-lista"></div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-contenido">
+            <span class="close">&times;</span>
+            <h2 id="modal-titulo"></h2>
+            <div class="modal-body">
+                <ul id="modal-actividades" class="modal-actividades"></ul>
+                <div class="modal-imagenes">
+                    <img id="modal-imagen1" src="" alt="Imagen evento 1">
+                </div>
+            </div>
+            <p id="modal-descripcion" class="modal-descripcion"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

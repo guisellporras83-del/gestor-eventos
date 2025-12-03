@@ -1,0 +1,169 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #fff0f5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.contenedor-principal {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fff0f5;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-principal {
+    color: #ff4fa3;
+}
+
+.titulo-principal .emoji {
+    color: inherit;
+    filter: none;
+}
+
+
+.subtitulo {
+    font-size: 1.2em;
+    color: #ff8fb1;
+    margin-bottom: 20px;
+}
+
+
+.evento {
+    background-color: #ffe6f0;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.evento h3 {
+    margin-top: 0;
+    color: #ff4d94;
+}
+
+.evento p strong {
+    font-weight: bold;
+}
+
+.boton {
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: none;
+    background-color: #ff6fa3;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.boton:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ffb6c1;
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-contenido {
+    background-color: #fff0f5;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 800px;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-body {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.modal-actividades {
+    list-style: none;
+    text-align: left;
+    padding-left: 0;
+    flex: 1;
+}
+
+.modal-actividades li {
+    margin-bottom: 5px;
+}
+
+.modal-imagenes {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal-imagenes img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.modal-descripcion {
+    text-align: left;
+    color: #ff4d94;
+}
+
+
+#modal-titulo {
+    color: #ff4fa3 !important;
+    font-weight: bold;
+}
+
+
+.close {
+    color: #ff4fa3 !important;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.actividad-titulo {
+    font-weight: bold;
+}
+
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    25%,
+    75% {
+        transform: scale(1.1);
+    }
+}
